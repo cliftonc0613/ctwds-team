@@ -26,3 +26,5 @@ npm-debug.log*
 # Node (in case tooling is added later)
 node_modules/
 dist/
+
+!.claude/settings.json
