@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "agricidaniel-claude-seo": {
+      "source": { "source": "github", "repo": "AgriciDaniel/claude-seo", "ref": "v2.7.1" }
+    },
+    "agricidaniel-blog": {
+      "source": { "source": "github", "repo": "AgriciDaniel/claude-blog", "ref": "v2.4.0" }
+    }
+  },
+  "enabledPlugins": {
+    "claude-seo@agricidaniel-claude-seo": true,
+    "claude-blog@agricidaniel-blog": true
+  }
+}
